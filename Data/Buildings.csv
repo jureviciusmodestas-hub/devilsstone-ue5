@@ -1,0 +1,10 @@
+RowName,TileX,TileY,TilesW,TilesD,RoofColor,RoofColorDark,Sign,TwoStory,Thatch,Tower,LogWalls,Chimney,Stork
+Building_01,27,7,3,2,#6e665c,#4a443c,,true,false,false,true,true,false
+Building_02,23,11,2,2,#8a5a2a,#5e3c1a,,true,true,false,true,false,false
+Building_03,5,5,3,3,#5e5850,#403c36,smith,true,false,false,true,true,false
+Building_04,9,5,3,3,#6a6258,#46413a,armor,true,false,false,true,false,false
+Building_05,17,5,3,2,#6f7d33,#4c5722,herb,true,true,false,true,false,false
+Building_06,5,10,2,2,#4f2a80,#341a58,scroll,true,false,true,false,false,false
+Building_07,5,15,3,2,#8a5a2a,#5e3c1a,tailor,true,true,false,true,false,false
+Building_08,27,18,3,2,#8a6a34,#5e4620,,true,true,false,true,false,true
+Building_09,73,72,3,2,#6a5a2a,#4a3e1a,herb2,true,true,false,true,true,false

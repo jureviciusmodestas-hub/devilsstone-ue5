@@ -1,0 +1,866 @@
+{
+  "FOREST_HUT_BARRELS": [
+    {
+      "x": 77,
+      "y": 74
+    }
+  ],
+  "FOREST_HUT_TORCHES": [
+    {
+      "x": 71,
+      "y": 72
+    },
+    {
+      "x": 77,
+      "y": 72
+    },
+    {
+      "x": 71,
+      "y": 76
+    },
+    {
+      "x": 78,
+      "y": 76
+    }
+  ],
+  "SPIDER_WOODS_MONSTERS": {
+    "spider": {
+      "count": 65,
+      "name": [
+        "Nuodingas voras",
+        "Venom Spider"
+      ],
+      "lvl": 3
+    },
+    "lape": {
+      "count": 30,
+      "name": [
+        "Rudoji lapė",
+        "Red Fox"
+      ],
+      "lvl": 5
+    }
+  },
+  "SPIDER_WOODS_OUTER_TILES": 70,
+  "TOWN_OFFSET": {
+    "x": 13.5,
+    "y": 13.5
+  },
+  "VILLAGE_BARRELS": [
+    {
+      "x": 8,
+      "y": 6
+    },
+    {
+      "x": 8,
+      "y": 7
+    },
+    {
+      "x": 16,
+      "y": 6
+    },
+    {
+      "x": 20,
+      "y": 7
+    },
+    {
+      "x": 12,
+      "y": 5
+    },
+    {
+      "x": 9,
+      "y": 16
+    }
+  ],
+  "VILLAGE_BUILDINGS": [
+    {
+      "x": 27,
+      "y": 7,
+      "w": 3,
+      "d": 2,
+      "roof": "#6e665c",
+      "roofD": "#4a443c",
+      "v2": true,
+      "chim": true,
+      "log": true
+    },
+    {
+      "x": 23,
+      "y": 11,
+      "w": 2,
+      "d": 2,
+      "roof": "#8a5a2a",
+      "roofD": "#5e3c1a",
+      "v2": true,
+      "thatch": true,
+      "log": true
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "w": 3,
+      "d": 3,
+      "roof": "#5e5850",
+      "roofD": "#403c36",
+      "sign": "smith",
+      "chim": true,
+      "v2": true,
+      "log": true
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "w": 3,
+      "d": 3,
+      "roof": "#6a6258",
+      "roofD": "#46413a",
+      "sign": "armor",
+      "v2": true,
+      "log": true
+    },
+    {
+      "x": 17,
+      "y": 5,
+      "w": 3,
+      "d": 2,
+      "roof": "#6f7d33",
+      "roofD": "#4c5722",
+      "sign": "herb",
+      "v2": true,
+      "thatch": true,
+      "log": true
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "w": 2,
+      "d": 2,
+      "roof": "#4f2a80",
+      "roofD": "#341a58",
+      "sign": "scroll",
+      "tower": true,
+      "v2": true
+    },
+    {
+      "x": 5,
+      "y": 15,
+      "w": 3,
+      "d": 2,
+      "roof": "#8a5a2a",
+      "roofD": "#5e3c1a",
+      "sign": "tailor",
+      "v2": true,
+      "thatch": true,
+      "log": true
+    },
+    {
+      "x": 27,
+      "y": 18,
+      "w": 3,
+      "d": 2,
+      "roof": "#8a6a34",
+      "roofD": "#5e4620",
+      "v2": true,
+      "thatch": true,
+      "log": true,
+      "stork": true
+    },
+    {
+      "x": 73,
+      "y": 72,
+      "w": 3,
+      "d": 2,
+      "roof": "#6a5a2a",
+      "roofD": "#4a3e1a",
+      "v2": true,
+      "thatch": true,
+      "chim": true,
+      "log": true,
+      "sign": "herb2"
+    }
+  ],
+  "VILLAGE_FENCE": [
+    {
+      "x": 3,
+      "y": 3
+    },
+    {
+      "x": 3,
+      "y": 21
+    },
+    {
+      "x": 4,
+      "y": 3
+    },
+    {
+      "x": 4,
+      "y": 21
+    },
+    {
+      "x": 5,
+      "y": 3
+    },
+    {
+      "x": 6,
+      "y": 3
+    },
+    {
+      "x": 7,
+      "y": 3
+    },
+    {
+      "x": 8,
+      "y": 3
+    },
+    {
+      "x": 9,
+      "y": 3
+    },
+    {
+      "x": 10,
+      "y": 3
+    },
+    {
+      "x": 11,
+      "y": 3
+    },
+    {
+      "x": 12,
+      "y": 3
+    },
+    {
+      "x": 13,
+      "y": 3
+    },
+    {
+      "x": 14,
+      "y": 3
+    },
+    {
+      "x": 15,
+      "y": 3
+    },
+    {
+      "x": 16,
+      "y": 3
+    },
+    {
+      "x": 17,
+      "y": 3
+    },
+    {
+      "x": 17,
+      "y": 21
+    },
+    {
+      "x": 18,
+      "y": 3
+    },
+    {
+      "x": 18,
+      "y": 21
+    },
+    {
+      "x": 19,
+      "y": 3
+    },
+    {
+      "x": 19,
+      "y": 21
+    },
+    {
+      "x": 20,
+      "y": 3
+    },
+    {
+      "x": 20,
+      "y": 21
+    },
+    {
+      "x": 21,
+      "y": 3
+    },
+    {
+      "x": 21,
+      "y": 21
+    },
+    {
+      "x": 22,
+      "y": 3
+    },
+    {
+      "x": 22,
+      "y": 21
+    },
+    {
+      "x": 23,
+      "y": 3
+    },
+    {
+      "x": 23,
+      "y": 21
+    },
+    {
+      "x": 24,
+      "y": 3
+    },
+    {
+      "x": 24,
+      "y": 21
+    },
+    {
+      "x": 25,
+      "y": 3
+    },
+    {
+      "x": 25,
+      "y": 21
+    },
+    {
+      "x": 26,
+      "y": 3
+    },
+    {
+      "x": 26,
+      "y": 21
+    },
+    {
+      "x": 27,
+      "y": 3
+    },
+    {
+      "x": 27,
+      "y": 21
+    },
+    {
+      "x": 28,
+      "y": 3
+    },
+    {
+      "x": 28,
+      "y": 21
+    },
+    {
+      "x": 29,
+      "y": 3
+    },
+    {
+      "x": 29,
+      "y": 21
+    },
+    {
+      "x": 30,
+      "y": 3
+    },
+    {
+      "x": 30,
+      "y": 21
+    },
+    {
+      "x": 31,
+      "y": 3
+    },
+    {
+      "x": 31,
+      "y": 21
+    },
+    {
+      "x": 32,
+      "y": 3
+    },
+    {
+      "x": 32,
+      "y": 21
+    },
+    {
+      "x": 33,
+      "y": 3
+    },
+    {
+      "x": 33,
+      "y": 21
+    },
+    {
+      "x": 3,
+      "y": 3
+    },
+    {
+      "x": 33,
+      "y": 3
+    },
+    {
+      "x": 3,
+      "y": 4
+    },
+    {
+      "x": 33,
+      "y": 4
+    },
+    {
+      "x": 3,
+      "y": 5
+    },
+    {
+      "x": 33,
+      "y": 5
+    },
+    {
+      "x": 3,
+      "y": 6
+    },
+    {
+      "x": 33,
+      "y": 6
+    },
+    {
+      "x": 3,
+      "y": 7
+    },
+    {
+      "x": 33,
+      "y": 7
+    },
+    {
+      "x": 3,
+      "y": 8
+    },
+    {
+      "x": 33,
+      "y": 8
+    },
+    {
+      "x": 3,
+      "y": 9
+    },
+    {
+      "x": 33,
+      "y": 9
+    },
+    {
+      "x": 3,
+      "y": 10
+    },
+    {
+      "x": 33,
+      "y": 10
+    },
+    {
+      "x": 3,
+      "y": 11
+    },
+    {
+      "x": 3,
+      "y": 12
+    },
+    {
+      "x": 3,
+      "y": 13
+    },
+    {
+      "x": 3,
+      "y": 14
+    },
+    {
+      "x": 3,
+      "y": 15
+    },
+    {
+      "x": 3,
+      "y": 16
+    },
+    {
+      "x": 33,
+      "y": 16
+    },
+    {
+      "x": 3,
+      "y": 17
+    },
+    {
+      "x": 33,
+      "y": 17
+    },
+    {
+      "x": 3,
+      "y": 18
+    },
+    {
+      "x": 33,
+      "y": 18
+    },
+    {
+      "x": 3,
+      "y": 19
+    },
+    {
+      "x": 33,
+      "y": 19
+    },
+    {
+      "x": 3,
+      "y": 20
+    },
+    {
+      "x": 33,
+      "y": 20
+    },
+    {
+      "x": 3,
+      "y": 21
+    },
+    {
+      "x": 33,
+      "y": 21
+    }
+  ],
+  "VILLAGE_LANDMARKS": [
+    {
+      "kind": "fountain",
+      "x": 13.5,
+      "y": 13.5
+    },
+    {
+      "kind": "shadoof",
+      "x": 27.5,
+      "y": 11.5
+    },
+    {
+      "kind": "shrine",
+      "x": 30.5,
+      "y": 16.5
+    }
+  ],
+  "VILLAGE_NPCS": [
+    {
+      "name": [
+        "Girininkas Barzdius",
+        "Barzdius the Forester"
+      ],
+      "role": [
+        "Eliksyrai ir užduotys",
+        "Potions & quests"
+      ],
+      "x": 74.5,
+      "y": 75.6,
+      "shop": "forest"
+    },
+    {
+      "name": [
+        "Kalvis Andrius",
+        "Andrius the Blacksmith"
+      ],
+      "role": [
+        "Ginklai",
+        "Weapons"
+      ],
+      "x": 6.5,
+      "y": 8.6,
+      "shop": "smith"
+    },
+    {
+      "name": [
+        "Šarvų meistrė Rūta",
+        "Ruta the Armorer"
+      ],
+      "role": [
+        "Šarvai",
+        "Armor"
+      ],
+      "x": 10.5,
+      "y": 8.6,
+      "shop": "armor"
+    },
+    {
+      "name": [
+        "Žolininkė Ona",
+        "Ona the Herbalist"
+      ],
+      "role": [
+        "Eliksyrai",
+        "Potions"
+      ],
+      "x": 18.5,
+      "y": 7.6,
+      "shop": "herb"
+    },
+    {
+      "name": [
+        "Burtininkas Vaidotas",
+        "Vaidotas the Wizard"
+      ],
+      "role": [
+        "Ritiniai ir papuošalai",
+        "Scrolls & jewelry"
+      ],
+      "x": 6,
+      "y": 12.6,
+      "shop": "mage"
+    },
+    {
+      "name": [
+        "Seniūnas Kazimieras",
+        "Elder Kazimieras"
+      ],
+      "role": [
+        "Užduotys",
+        "Quests"
+      ],
+      "x": 15.5,
+      "y": 12.4,
+      "shop": "quest"
+    },
+    {
+      "name": [
+        "Meistras Jurgis",
+        "Jurgis the Craftsman"
+      ],
+      "role": [
+        "Šarvų gamyba",
+        "Armor crafting"
+      ],
+      "x": 6.5,
+      "y": 17.6,
+      "shop": "craft"
+    },
+    {
+      "name": [
+        "Mokytojas Algirdas",
+        "Algirdas the Trainer"
+      ],
+      "role": [
+        "Įgūdžiai",
+        "Skills"
+      ],
+      "x": 10.6,
+      "y": 13.5,
+      "shop": "train"
+    },
+    {
+      "name": [
+        "Įgūdžių meistras Vytautas",
+        "Vytautas the Skill Master"
+      ],
+      "role": [
+        "Įgūdžių tobulinimas",
+        "Skill upgrades"
+      ],
+      "x": 14.6,
+      "y": 18.8,
+      "shop": "skillm"
+    },
+    {
+      "name": [
+        "Legendų statula",
+        "Statue of Legends"
+      ],
+      "role": [
+        "Pažvelk į didvyrius",
+        "Behold the heroes"
+      ],
+      "x": 10.1,
+      "y": 17.4,
+      "shop": "legend",
+      "statue": true
+    },
+    {
+      "name": [
+        "Sargybos kapitonas Mindaugas",
+        "Captain Mindaugas of the Guard"
+      ],
+      "role": [
+        "Sunkios užduotys",
+        "Hard quests"
+      ],
+      "x": 20.5,
+      "y": 16.6,
+      "shop": "captain"
+    },
+    {
+      "name": [
+        "Sandėlininkas Feliksas",
+        "Feliks the Keeper"
+      ],
+      "role": [
+        "Saugykla",
+        "Storage"
+      ],
+      "x": 24.5,
+      "y": 13.5,
+      "shop": "bank"
+    },
+    {
+      "name": [
+        "Katė Priusė",
+        "Priuse the Cat"
+      ],
+      "role": [
+        "Paglostyk mane",
+        "Pet me"
+      ],
+      "x": 10.6,
+      "y": 20.4,
+      "shop": "cat"
+    },
+    {
+      "name": [
+        "Šuniukas Lokis",
+        "Lokis the Puppy"
+      ],
+      "role": [
+        "Paglostyk mane",
+        "Pet me"
+      ],
+      "x": 38,
+      "y": 19,
+      "shop": "dog",
+      "approx": true
+    },
+    {
+      "name": [
+        "Senis Vaidila",
+        "Old Vaidila"
+      ],
+      "role": [
+        "Bambeklis",
+        "The Grump"
+      ],
+      "x": 8,
+      "y": 33.3,
+      "shop": "guide"
+    },
+    {
+      "name": [
+        "Žirgyno prekeivis Tomas",
+        "Tomas the Mount Dealer"
+      ],
+      "role": [
+        "Mountai (parduotuvė)",
+        "Mounts (shop)"
+      ],
+      "x": 30,
+      "y": 14,
+      "shop": "mountshop",
+      "approx": true
+    },
+    {
+      "name": [
+        "Medkirtys Petras",
+        "Petras the Woodcutter"
+      ],
+      "role": [
+        "Prašo pagalbos",
+        "Needs help"
+      ],
+      "x": 26,
+      "y": 18,
+      "shop": "side",
+      "approx": true
+    },
+    {
+      "name": [
+        "Uogautoja Barbora",
+        "Barbora the Forager"
+      ],
+      "role": [
+        "Žolelių rinkimas",
+        "Herb gathering"
+      ],
+      "x": 37,
+      "y": 12,
+      "shop": "herb",
+      "approx": true
+    },
+    {
+      "name": [
+        "Medžiotojų seniūnas Gediminas",
+        "Gediminas the Hunt Master"
+      ],
+      "role": [
+        "Medžioklės užsakymai",
+        "Bounties"
+      ],
+      "x": 30,
+      "y": 24,
+      "shop": "bounty",
+      "approx": true
+    },
+    {
+      "name": [
+        "Arenos šeimininkas Vytenis",
+        "Vytenis the Arena Master"
+      ],
+      "role": [
+        "Arena",
+        "Arena"
+      ],
+      "x": 42,
+      "y": 17,
+      "shop": "arena",
+      "approx": true
+    }
+  ],
+  "VILLAGE_START_RAW": {
+    "x": 14.5,
+    "y": 14.8
+  },
+  "VILLAGE_TORCHES": [
+    {
+      "x": 10,
+      "y": 10
+    },
+    {
+      "x": 16,
+      "y": 10
+    },
+    {
+      "x": 10,
+      "y": 16
+    },
+    {
+      "x": 16,
+      "y": 16
+    },
+    {
+      "x": 12,
+      "y": 7
+    },
+    {
+      "x": 19,
+      "y": 9
+    },
+    {
+      "x": 22,
+      "y": 13
+    },
+    {
+      "x": 31,
+      "y": 13
+    },
+    {
+      "x": 22,
+      "y": 19
+    },
+    {
+      "x": 31,
+      "y": 19
+    },
+    {
+      "x": 12,
+      "y": 19
+    },
+    {
+      "x": 5,
+      "y": 20
+    }
+  ],
+  "VILLAGE_TRAIL_TORCHES": [
+    {
+      "x": 9,
+      "y": 25
+    },
+    {
+      "x": 7,
+      "y": 30
+    }
+  ]
+}

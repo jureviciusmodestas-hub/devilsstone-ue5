@@ -1,0 +1,21 @@
+RowName,Name_LT,Name_EN,Role_LT,Role_EN,TileX,TileY,Shop,Approx,Statue
+NPC_01,Girininkas Barzdius,Barzdius the Forester,Eliksyrai ir užduotys,Potions & quests,74.5,75.6,forest,false,false
+NPC_02,Kalvis Andrius,Andrius the Blacksmith,Ginklai,Weapons,6.5,8.6,smith,false,false
+NPC_03,Šarvų meistrė Rūta,Ruta the Armorer,Šarvai,Armor,10.5,8.6,armor,false,false
+NPC_04,Žolininkė Ona,Ona the Herbalist,Eliksyrai,Potions,18.5,7.6,herb,false,false
+NPC_05,Burtininkas Vaidotas,Vaidotas the Wizard,Ritiniai ir papuošalai,Scrolls & jewelry,6,12.6,mage,false,false
+NPC_06,Seniūnas Kazimieras,Elder Kazimieras,Užduotys,Quests,15.5,12.4,quest,false,false
+NPC_07,Meistras Jurgis,Jurgis the Craftsman,Šarvų gamyba,Armor crafting,6.5,17.6,craft,false,false
+NPC_08,Mokytojas Algirdas,Algirdas the Trainer,Įgūdžiai,Skills,10.6,13.5,train,false,false
+NPC_09,Įgūdžių meistras Vytautas,Vytautas the Skill Master,Įgūdžių tobulinimas,Skill upgrades,14.6,18.8,skillm,false,false
+NPC_10,Legendų statula,Statue of Legends,Pažvelk į didvyrius,Behold the heroes,10.1,17.4,legend,false,true
+NPC_11,Sargybos kapitonas Mindaugas,Captain Mindaugas of the Guard,Sunkios užduotys,Hard quests,20.5,16.6,captain,false,false
+NPC_12,Sandėlininkas Feliksas,Feliks the Keeper,Saugykla,Storage,24.5,13.5,bank,false,false
+NPC_13,Katė Priusė,Priuse the Cat,Paglostyk mane,Pet me,10.6,20.4,cat,false,false
+NPC_14,Šuniukas Lokis,Lokis the Puppy,Paglostyk mane,Pet me,38,19,dog,true,false
+NPC_15,Senis Vaidila,Old Vaidila,Bambeklis,The Grump,8,33.3,guide,false,false
+NPC_16,Žirgyno prekeivis Tomas,Tomas the Mount Dealer,Mountai (parduotuvė),Mounts (shop),30,14,mountshop,true,false
+NPC_17,Medkirtys Petras,Petras the Woodcutter,Prašo pagalbos,Needs help,26,18,side,true,false
+NPC_18,Uogautoja Barbora,Barbora the Forager,Žolelių rinkimas,Herb gathering,37,12,herb,true,false
+NPC_19,Medžiotojų seniūnas Gediminas,Gediminas the Hunt Master,Medžioklės užsakymai,Bounties,30,24,bounty,true,false
+NPC_20,Arenos šeimininkas Vytenis,Vytenis the Arena Master,Arena,Arena,42,17,arena,true,false

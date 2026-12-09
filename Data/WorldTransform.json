@@ -1,0 +1,8 @@
+{
+  "townOffsetTileX": 13.5,
+  "townOffsetTileY": 13.5,
+  "playerStartTileX": 14.5,
+  "playerStartTileY": 14.8,
+  "villageScale": 1.8,
+  "note": "WorldX = (TileX - townOffsetTileX) * villageScale * UNIT_SCALE; WorldY = (TileY - townOffsetTileY) * villageScale * UNIT_SCALE. UNIT_SCALE is chosen per-engine (e.g. 100 = 1 Unreal unit per source-tile-fraction*100cm); pick a value that feels right for character size in UE5 and keep it consistent everywhere."
+}

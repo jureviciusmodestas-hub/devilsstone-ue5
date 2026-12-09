@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "",
+	"Description": "Devil's Stone — Unreal Engine 5 port of the original browser RPG (devilsstone.com)",
+	"Modules": [
+		{
+			"Name": "DevilsStone",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
